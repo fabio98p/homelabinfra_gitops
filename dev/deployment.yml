@@ -1,17 +1,17 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: myapp
+  name: deploymentapp
   namespace: myapp
 spec:
   selector:
     matchLabels:
-      app: myapp
+      app: argodc-test
   replicas: 2 
   template:
     metadata:
       labels:
-        app: myapp
+        app: argodc-test
     spec:
       containers:
       - name: myapp
