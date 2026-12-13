@@ -11,7 +11,7 @@ spec:
     targetRevision: HEAD
     path: dev
   destination: # destination to applay the edit checked in the source
-    server: https://kuberneties.default.svc
+    server: https://kubernetes.default.svc
     namespace: 
   
   syncPolicy:

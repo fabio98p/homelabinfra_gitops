@@ -24,6 +24,9 @@ kubectl scale deployment/first-app --replicas=6
 kubectl create namespace argocd
 kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 
+# configure argocd
+kubectl apply -f application.yaml
+
 # interact with ui
 kubectl port-forward -n argocd svc/argocd-server 8080:443
 see localhost:8080
@@ -34,3 +37,4 @@ password:
 ❯ kubectl get secret argocd-initial-admin-secret -n argocd -o yaml
 ❯ echo {{password}} | base64 --decode
 OhiDbvVnOYfWeLXU
+
