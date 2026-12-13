@@ -7,7 +7,7 @@ spec:
   project: default
 
   source: # source to check for update
-    repoURL: git@github.com:fabio98p/homelabinfra_gitops.git
+    repoURL: https://github.com/fabio98p/homelabinfra_gitops.git
     targetRevision: HEAD
     path: dev
   destination: # destination to applay the edit checked in the source
