@@ -7,7 +7,7 @@ spec:
   selector:
     matchLabels:
       app: argodc-test
-  replicas: 5
+  replicas: 1
   template:
     metadata:
       labels:
